@@ -1,0 +1,127 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+body{
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+.left{
+    width: 25vw;
+    padding: 10px;
+    
+}
+.right{
+    width: 75vw;
+
+  
+}
+.home{
+
+}
+.home ul li{
+width: 14px;
+ list-style: none;
+ display: flex;
+ gap: 15px;
+ padding-top: 14px;
+ font-weight: bold;
+}
+.header .nav,
+.header .nav i {
+    color: #ffffff;
+}
+.header .nav {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.header .nav i {
+    font-size: 24px;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.p-1{
+    padding: 10px;
+}
+.heading{
+    width: 100%;
+
+ display: flex;
+ gap: 15px;
+ padding-top: 14px;
+ padding: 23px 14px;
+ font-weight: bold;
+ align-items: center;
+ font-size: 13px;
+}
+.heading img{
+ width: 30px;
+}
+.library{
+    min-height: 80vh;
+    position: relative;
+}
+.footer{
+    display: flex;
+    font-size: 10px;
+    gap: 13px;
+    position: absolute;
+    bottom: 0;
+    padding: 10px;
+}
+.footer a{
+    color: gray;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color:rgb(34,34,34);
+
+}
+.header > *{
+padding: 20px;
+
+}
+.spotify-playlist{
+    padding: 6px;
+
+}
+.card{
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #252525;
+    position: relative;
+}
+.card >*{
+    padding-top: 10px;
+}
+.card img{
+    width: 100%;
+    object-fit: contain;
+
+}
+.cardcontainer{
+    margin: 30px;
+display: flex;
+gap: 10px;
+flex-wrap: wrap;
+}
+.play{
+    position: absolute;
+    top: 168px;
+    right: 17px;
+    opacity: 0;
+    transition: all 1s ease-in-out;
+
+}
